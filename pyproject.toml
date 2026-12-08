@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mujoco-capsule-box-derivative"
+version = "0.1.0"
+authors = [
+  { name="Kleiton Bernardino", email="kleiton.bernardino@gmail.com" },
+]
+description = "Analytical Jacobian and mollified capsule-box contact normal derivatives for MuJoCo physics engine"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.22.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative"
+"Bug Tracker" = "https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative/issues"
