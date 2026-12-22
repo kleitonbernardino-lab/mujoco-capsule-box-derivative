@@ -93,3 +93,8 @@ pytest tests/ -v
 
 ## 6. License
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
+
+## Scope & Limitations
+
+- **Exterior / grazing contact domain (box interior not modeled):** The analytical $C^1$-mollified projection applies to witness points outside or within the surface transition band of the box. Deep interior penetration (where the capsule witness point lies strictly inside the box half-extents with zero exterior normal projection) is outside the modeled domain.
+- **Standalone NumPy kernel & host-dependent timings:** This showcase kernel executes independently without requiring a `mujoco` binary installation; measured speedup ratios (`~1.9x` vs geometry-only 6-point centered FD) vary with host CPU and NumPy BLAS backend.
